@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <title>ABV</title>
+</head>
+<body>
+  <div class="header-container"> 
+    <img class="logo" src="assets/abvlogo.png">
+    <a href="landing.html">
+      <h1 class="header-main">PRESS TO START</h1>
+    </a>
+  </div>
+</body>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const links = document.querySelectorAll(".page-link");
+  
+    links.forEach(link => {
+      link.addEventListener("click", function (e) {
+        e.preventDefault(); // stop default navigation
+        document.body.classList.add("fade-out"); // trigger fade out
+  
+        // after animation, go to the new page
+        setTimeout(() => {
+          window.location = this.href;
+        }, 1000); // match transition duration
+      });
+    });
+  });
+  </script>
+  
+</html>

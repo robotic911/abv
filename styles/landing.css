@@ -1,0 +1,64 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-size: cover;       /* makes it fill the screen */
+  background-position: center;  /* centers it */
+  background-repeat: no-repeat; /* avoids repeating */
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  column-gap: 40px;
+  width: 100%;
+}
+.card {
+  height: 770px;
+  width: 275px;
+  background-color: rgba(118, 114, 113, 0.53);
+  overflow: hidden; /* prevents image overflow */
+  border-radius: 10px; /* optional: rounded corners */
+  cursor: pointer;
+}
+
+.card:hover {
+  border: 2px solid #00ffff; /* visible border */
+  box-shadow: 0 0 15px #00ffff, /* inner glow */
+              0 0 30px #00ffff; /* outer glow */
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* makes image fill without distortion */
+  display: block; /* removes small gap under img */
+  filter: grayscale(100%); /* black & white by default */
+  transition: filter 0.3s ease; /* smooth color transition */
+}
+
+.card:hover .card-image {
+  filter: grayscale(0%); /* restores color on hover */
+}
+.select-genre-text{
+  position: absolute;
+  color:white;
+  font-size: 30px;
+  font-family: 'Press Start 2P';
+  transition: color 0.4s ease, text-shadow 0.1s ease;
+  top: 750px;
+  text-shadow: 0 0 1px #ffffff,
+               0 0 1px #ffffff,
+               0 0 1px #ffffff,
+               0 0 5px #ffffff;
+  
+  background-color: rgba(30, 30, 30, 0.4);
+
+}

@@ -1,0 +1,52 @@
+html{
+  height: 100%;
+}
+body{
+  background-color: #042b60;
+  height: 100%;
+  margin: 0; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 1;
+  transition: opacity 0.5s ease;
+}
+
+body.fade-out {
+  opacity: 0;
+}
+
+
+.header-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.logo{
+  position: absolute;
+  top: 260px;
+  width: 100px;
+}
+.header-main{
+  color:white;
+  font-size: 60px;
+  font-family: 'Press Start 2P';
+  transition: color 0.4s ease, text-shadow 0.1s ease;
+  cursor: pointer;
+
+}
+.header-main:hover{
+  color: #ffffff; /* optional color change */
+  text-shadow: 0 0 5px #ffffff,
+               0 0 10px #ffffff,
+               0 0 20px #ffffff,
+               0 0 40px #ffffff;
+}
+a {
+  text-decoration: none; /* removes the underline */
+  color: inherit; /* optional: matches parent text color */
+}
+
+
